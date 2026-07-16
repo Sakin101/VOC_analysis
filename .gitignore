@@ -1,0 +1,19 @@
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.txt
+*.json
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
